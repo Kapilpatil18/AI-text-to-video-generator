@@ -79,12 +79,3 @@ npm run dev
 ## Important security note
 
 The password-reset screen is intentionally a request-only flow. A password is never changed based on an email address alone. To make it fully functional, add a verified, time-limited reset token and an email delivery provider.
-
-## Resume-ready description
-
-Built an AI text-to-video preview studio using React, Tailwind CSS, Python, and SQLite. Implemented token-based authentication, protected routes, validated generation jobs, asynchronous status polling, and a browser-rendered animated preview library
-                              ↓
-                         Celery Worker
-                              ↓
-                    SVD Model → AWS S3
-```
